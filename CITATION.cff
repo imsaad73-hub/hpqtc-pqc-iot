@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "HPQTC: simulator, ns-3 cross-validation and data"
+authors:
+  - family-names: Al-Rousan
+    given-names: Thamer
+  - family-names: Almourish
+    given-names: Mohammed Hashem
+  - family-names: Alhejoj
+    given-names: Ali N.
+  - family-names: Darwish
+    given-names: Ibrahim M.
+  - family-names: Mamdouh
+    given-names: Loay
+license: MIT
+repository-code: "https://github.com/imsaad73-hub/hpqtc-pqc-iot"
